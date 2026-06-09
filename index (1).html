@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pramod Muraleedharan | Data Analytics Leader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Animated background blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">PM<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Manager — Data Analytics @ EY</p>
+        <h1 class="hero-title">
+          <span class="line">Pramod</span>
+          <span class="line accent-text">Muraleedharan</span>
+        </h1>
+        <p class="hero-subtitle">
+          15+ years turning complex data into audit-grade insights.<br/>
+          SAP · Power BI · Alteryx · SQL · Oracle · Tableau
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">View Experience</a>
+          <a href="mailto:pramodmurali2000@gmail.com" class="btn btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="15">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Years Exp</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="18">0</span>
+            <span class="stat-label">Team Size</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="6">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-glow"></div>
+        <div class="photo-ring"></div>
+        <img src="photo.png" alt="Pramod Muraleedharan" class="hero-photo" id="heroPhoto" />
+        <div class="photo-badge">
+          <span>EY</span>
+          <span class="badge-label">Data Analytics</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Data-Driven. Audit-Focused.<br/><span class="accent-text">Results-Oriented.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="glass-card about-card" data-anim="fade-left">
+          <div class="card-icon">📊</div>
+          <h3>Analytics Leader</h3>
+          <p>Managing FSO EMEIA regional Data Analytics with an 18-member team at Ernst & Young LLP, transforming large-volume SAP/Oracle data into actionable audit insights.</p>
+        </div>
+        <div class="glass-card about-card" data-anim="fade-up">
+          <div class="card-icon">💼</div>
+          <h3>Financial Expert</h3>
+          <p>Deep expertise in Financial Reporting, XBRL, US GAAP taxonomy, SEC compliance requirements, and end-to-end project management across global clients.</p>
+        </div>
+        <div class="glass-card about-card" data-anim="fade-right">
+          <div class="card-icon">🔧</div>
+          <h3>Tech-Savvy</h3>
+          <p>Hands-on with Alteryx, Power BI, Spotfire, Tableau, SAP R/3, Oracle, SQL, and MS Visio — bridging the gap between raw data and business decisions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Work History</span>
+        <h2 class="section-title">Career <span class="accent-text">Timeline</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-anim="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Manager — Data Analytics (Audit)</h3>
+                <span class="company">Ernst &amp; Young LLP</span>
+              </div>
+              <span class="timeline-date">Dec 2017 – Present</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Lead FSO EMEIA regional analytics with an 18-member team</li>
+              <li>Transform large-volume SAP/Oracle data; deliver results to auditors</li>
+              <li>Champion data integration, visualization principles in audit analytics</li>
+              <li>Drive training, recruitment, and practice management activities</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">SAP</span>
+              <span class="tag">Oracle</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Alteryx</span>
+              <span class="tag">Team Leadership</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-anim="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Sr. Financial Analyst — Financial Reporting</h3>
+                <span class="company">RR Donnelley India Outsource Pvt Ltd.</span>
+              </div>
+              <span class="timeline-date">Apr 2011 – Dec 2017</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Managed a team of 8–11 analysts with end-to-end project ownership</li>
+              <li>Mapped financial data using US GAAP, created custom XBRL taxonomies</li>
+              <li>SPOC for onshore clients; managed SEC compliance requirements</li>
+              <li>Documented SOPs, conducted trainings, and performed onshore sign-offs</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">XBRL</span>
+              <span class="tag">US GAAP</span>
+              <span class="tag">SEC Compliance</span>
+              <span class="tag">Financial Reporting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-anim="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Jr. SAP Financial Consultant</h3>
+                <span class="company">SENSE Technologies Ltd., Chennai</span>
+              </div>
+              <span class="timeline-date">Oct 2008 – Sep 2010</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Production support on SAP R/3 — invoice processing, vendor reconciliation</li>
+              <li>SAP BI report generation, account clearing, GL/Vendor/Customer analysis</li>
+              <li>Cross-trained in Global Sourcing; trained new employees on process gaps</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">SAP R/3</span>
+              <span class="tag">SAP BI</span>
+              <span class="tag">Reconciliation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-anim="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Branch Operations</h3>
+                <span class="company">NBFC, Bangalore</span>
+              </div>
+              <span class="timeline-date">Aug 2006 – Sep 2008</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Finalized accounts and achieved individual/branch business targets</li>
+              <li>Ensured KYC compliance, branch security, and staff discipline</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Finance</span>
+              <span class="tag">KYC</span>
+              <span class="tag">Compliance</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tech Stack</span>
+        <h2 class="section-title">Skills &amp; <span class="accent-text">Expertise</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="glass-card skill-card" data-anim="fade-up">
+          <h4 class="skill-cat">Analytics Tools</h4>
+          <div class="skill-bars">
+            <div class="skill-item"><span>Alteryx</span><div class="bar"><div class="bar-fill" data-w="93"></div></div></div>
+            <div class="skill-item"><span>Power BI</span><div class="bar"><div class="bar-fill" data-w="90"></div></div></div>
+            <div class="skill-item"><span>Tableau</span><div class="bar"><div class="bar-fill" data-w="88"></div></div></div>
+            <div class="skill-item"><span>Spotfire</span><div class="bar"><div class="bar-fill" data-w="85"></div></div></div>
+          </div>
+        </div>
+        <div class="glass-card skill-card" data-anim="fade-up" style="animation-delay:.1s">
+          <h4 class="skill-cat">ERP &amp; Databases</h4>
+          <div class="skill-bars">
+            <div class="skill-item"><span>SAP R/3 (FI/CO)</span><div class="bar"><div class="bar-fill" data-w="92"></div></div></div>
+            <div class="skill-item"><span>Oracle</span><div class="bar"><div class="bar-fill" data-w="88"></div></div></div>
+            <div class="skill-item"><span>SQL</span><div class="bar"><div class="bar-fill" data-w="87"></div></div></div>
+            <div class="skill-item"><span>Tally</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></div>
+          </div>
+        </div>
+        <div class="glass-card skill-card" data-anim="fade-up" style="animation-delay:.2s">
+          <h4 class="skill-cat">Finance &amp; Reporting</h4>
+          <div class="skill-bars">
+            <div class="skill-item"><span>XBRL</span><div class="bar"><div class="bar-fill" data-w="94"></div></div></div>
+            <div class="skill-item"><span>Financial Reporting</span><div class="bar"><div class="bar-fill" data-w="95"></div></div></div>
+            <div class="skill-item"><span>Reconciliation</span><div class="bar"><div class="bar-fill" data-w="92"></div></div></div>
+            <div class="skill-item"><span>Data Transformation</span><div class="bar"><div class="bar-fill" data-w="90"></div></div></div>
+          </div>
+        </div>
+        <div class="glass-card skill-card" data-anim="fade-up" style="animation-delay:.3s">
+          <h4 class="skill-cat">Methodology &amp; Tools</h4>
+          <div class="skill-bars">
+            <div class="skill-item"><span>Agile / SAFe 6</span><div class="bar"><div class="bar-fill" data-w="85"></div></div></div>
+            <div class="skill-item"><span>JIRA</span><div class="bar"><div class="bar-fill" data-w="83"></div></div></div>
+            <div class="skill-item"><span>MS Visio</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></div>
+            <div class="skill-item"><span>MS Office / Excel</span><div class="bar"><div class="bar-fill" data-w="97"></div></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- Floating skill badges -->
+      <div class="badge-cloud" data-anim="fade-up">
+        <span class="badge-pill">Excel</span>
+        <span class="badge-pill">SQL</span>
+        <span class="badge-pill">Alteryx</span>
+        <span class="badge-pill">Power BI</span>
+        <span class="badge-pill">Spotfire</span>
+        <span class="badge-pill">SAP R3</span>
+        <span class="badge-pill">Oracle</span>
+        <span class="badge-pill">XBRL</span>
+        <span class="badge-pill">Tableau</span>
+        <span class="badge-pill">Tally</span>
+        <span class="badge-pill">JIRA</span>
+        <span class="badge-pill">Agile</span>
+        <span class="badge-pill">MS Visio</span>
+        <span class="badge-pill">Data Analytics</span>
+        <span class="badge-pill">Financial Reporting</span>
+        <span class="badge-pill">Reconciliation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION & CERTIFICATIONS -->
+  <section class="section section-alt" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Education &amp; <span class="accent-text">Certifications</span></h2>
+      </div>
+      <div class="cred-grid">
+        <div class="glass-card cred-card" data-anim="fade-left">
+          <div class="cred-icon">🎓</div>
+          <h4>MBA — Finance</h4>
+          <p class="cred-inst">St John's College</p>
+          <p class="cred-year">2004 – 2006 · 70%</p>
+        </div>
+        <div class="glass-card cred-card" data-anim="fade-left" style="animation-delay:.1s">
+          <div class="cred-icon">🎓</div>
+          <h4>B.Com — Income Tax</h4>
+          <p class="cred-inst">SN College</p>
+          <p class="cred-year">2001 – 2004 · 66%</p>
+        </div>
+        <div class="glass-card cred-card" data-anim="fade-up">
+          <div class="cred-icon">🥇</div>
+          <h4>Silver Badge — Data Integration</h4>
+          <p class="cred-inst">Ernst &amp; Young</p>
+        </div>
+        <div class="glass-card cred-card" data-anim="fade-up" style="animation-delay:.1s">
+          <div class="cred-icon">🥉</div>
+          <h4>Bronze Badge — Data Viz / DS / Digital</h4>
+          <p class="cred-inst">Ernst &amp; Young</p>
+        </div>
+        <div class="glass-card cred-card" data-anim="fade-right">
+          <div class="cred-icon">⚙️</div>
+          <h4>Alteryx Core · Spotfire · Tableau · Power BI</h4>
+          <p class="cred-inst">Alteryx, Udemy, EY</p>
+        </div>
+        <div class="glass-card cred-card" data-anim="fade-right" style="animation-delay:.1s">
+          <div class="cred-icon">🗄️</div>
+          <h4>Oracle DB Administration</h4>
+          <p class="cred-inst">Pinnacle Innovative Pvt Ltd</p>
+        </div>
+        <div class="glass-card cred-card" data-anim="fade-left">
+          <div class="cred-icon">🔄</div>
+          <h4>SAFe 6 — Scaled Agile</h4>
+          <p class="cred-inst">Scaled Agile Inc.</p>
+        </div>
+        <div class="glass-card cred-card" data-anim="fade-left" style="animation-delay:.1s">
+          <div class="cred-icon">💻</div>
+          <h4>SAP R3 FI/CO Module Training</h4>
+          <p class="cred-inst">RVE Technologies, Bangalore</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES -->
+  <section class="section" id="languages">
+    <div class="container">
+      <div class="lang-row" data-anim="fade-up">
+        <div class="glass-card lang-card">
+          <span class="lang-flag">🇬🇧</span>
+          <span class="lang-name">English</span>
+          <span class="lang-level">Professional</span>
+        </div>
+        <div class="glass-card lang-card">
+          <span class="lang-flag">🇮🇳</span>
+          <span class="lang-name">Malayalam</span>
+          <span class="lang-level">Native</span>
+        </div>
+        <div class="glass-card lang-card">
+          <span class="lang-flag">🇮🇳</span>
+          <span class="lang-name">Tamil</span>
+          <span class="lang-level">Elementary</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="accent-text">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="glass-card contact-card" data-anim="fade-left">
+          <a href="mailto:pramodmurali2000@gmail.com" class="contact-link">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <p class="contact-type">Email</p>
+              <p class="contact-value">pramodmurali2000@gmail.com</p>
+            </div>
+          </a>
+        </div>
+        <div class="glass-card contact-card" data-anim="fade-up">
+          <a href="tel:9847763649" class="contact-link">
+            <div class="contact-icon">📞</div>
+            <div>
+              <p class="contact-type">Phone</p>
+              <p class="contact-value">+91 9847763649</p>
+            </div>
+          </a>
+        </div>
+        <div class="glass-card contact-card" data-anim="fade-right">
+          <a href="https://linkedin.com/in/Pramod-murali-43765a58" target="_blank" class="contact-link">
+            <div class="contact-icon">💼</div>
+            <div>
+              <p class="contact-type">LinkedIn</p>
+              <p class="contact-value">Pramod-murali-43765a58</p>
+            </div>
+          </a>
+        </div>
+      </div>
+      <p class="contact-address" data-anim="fade-up">
+        📍 Nelliyazhikathu Veedu, Pampalil, Perinad PO, Kollam, Kerala 691601, India
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Crafted with ✨ · Pramod Muraleedharan © 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
